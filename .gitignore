@@ -1,0 +1,5 @@
+# STM32CubeIDE build output and local debug settings
+firmware/Debug/
+firmware/Release/
+firmware/.settings/
+*.launch

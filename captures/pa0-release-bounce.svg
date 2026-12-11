@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="330" font-family="sans-serif">
+<rect width="880" height="330" fill="white"/>
+<text x="70" y="36" font-size="14" font-weight="bold">PA0 at a clean release (one rising edge)</text>
+<text x="62" y="55" font-size="12" text-anchor="end">high</text>
+<text x="62" y="115" font-size="12" text-anchor="end">low</text>
+<polyline fill="none" stroke="#1565c0" stroke-width="2" points="70.0,110.0 196.7,110.0 196.7,50.0 830.0,50.0"/>
+<line x1="70.0" y1="116" x2="70.0" y2="122" stroke="#555"/>
+<text x="70.0" y="136" font-size="11" text-anchor="middle">-2 ms</text>
+<line x1="196.7" y1="116" x2="196.7" y2="122" stroke="#555"/>
+<text x="196.7" y="136" font-size="11" text-anchor="middle">0 ms</text>
+<line x1="323.3" y1="116" x2="323.3" y2="122" stroke="#555"/>
+<text x="323.3" y="136" font-size="11" text-anchor="middle">2 ms</text>
+<line x1="450.0" y1="116" x2="450.0" y2="122" stroke="#555"/>
+<text x="450.0" y="136" font-size="11" text-anchor="middle">4 ms</text>
+<line x1="576.7" y1="116" x2="576.7" y2="122" stroke="#555"/>
+<text x="576.7" y="136" font-size="11" text-anchor="middle">6 ms</text>
+<line x1="703.3" y1="116" x2="703.3" y2="122" stroke="#555"/>
+<text x="703.3" y="136" font-size="11" text-anchor="middle">8 ms</text>
+<line x1="830.0" y1="116" x2="830.0" y2="122" stroke="#555"/>
+<text x="830.0" y="136" font-size="11" text-anchor="middle">10 ms</text>
+<text x="70" y="186" font-size="14" font-weight="bold">PA0 at a bouncing release: 5 edges in 7.645 ms, 2 of them falling</text>
+<text x="62" y="205" font-size="12" text-anchor="end">high</text>
+<text x="62" y="265" font-size="12" text-anchor="end">low</text>
+<polyline fill="none" stroke="#1565c0" stroke-width="2" points="70.0,260.0 196.7,260.0 196.7,200.0 198.5,200.0 198.5,260.0 560.3,260.0 560.3,200.0 564.6,200.0 564.6,260.0 680.9,260.0 680.9,200.0 830.0,200.0"/>
+<line x1="70.0" y1="266" x2="70.0" y2="272" stroke="#555"/>
+<text x="70.0" y="286" font-size="11" text-anchor="middle">-2 ms</text>
+<line x1="196.7" y1="266" x2="196.7" y2="272" stroke="#555"/>
+<text x="196.7" y="286" font-size="11" text-anchor="middle">0 ms</text>
+<line x1="323.3" y1="266" x2="323.3" y2="272" stroke="#555"/>
+<text x="323.3" y="286" font-size="11" text-anchor="middle">2 ms</text>
+<line x1="450.0" y1="266" x2="450.0" y2="272" stroke="#555"/>
+<text x="450.0" y="286" font-size="11" text-anchor="middle">4 ms</text>
+<line x1="576.7" y1="266" x2="576.7" y2="272" stroke="#555"/>
+<text x="576.7" y="286" font-size="11" text-anchor="middle">6 ms</text>
+<line x1="703.3" y1="266" x2="703.3" y2="272" stroke="#555"/>
+<text x="703.3" y="286" font-size="11" text-anchor="middle">8 ms</text>
+<line x1="830.0" y1="266" x2="830.0" y2="272" stroke="#555"/>
+<text x="830.0" y="286" font-size="11" text-anchor="middle">10 ms</text>
+<text x="70" y="318" font-size="11" fill="#555">Logic analyzer, 1 MHz sample rate; time 0 = first edge of the release. Capture of 2026-12-11.</text>
+</svg>
